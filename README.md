@@ -100,7 +100,9 @@ supply-chain-analysis/
 └── images/
     └── dashboard_screenshots/
 ```
+## Dashboard Preview
 
+![Supply Chain Dashboard](images/dashboard.png)
 *File names and folders are examples. Upload only files that you have saved and verified.*
 
 ## Conclusion
